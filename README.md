@@ -77,3 +77,20 @@ Easy to swap models (OpenAI, Groq, DeepSeek, etc.)
 Replace CSV with bank APIs or UPI SMS parser
 
 Extend RAG to support PDFs or receipts
+
+
+
+
+🛠 Tech Stack
+
+Python 3.10+
+
+Pathway – for RAG & vector retrieval
+
+OpenAI-compatible LLM
+
+Streamlit – user interface
+
+Pandas – data processing
+
+Tiktoken – tokenization
